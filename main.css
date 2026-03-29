@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family: sans-serif;
+    overflow: hidden; 
+}
+
+body {
+   
+    background: linear-gradient(135deg, #e8f0fe 0%, #dce4eb 100%);
+    
+    /* Option 2: Jodi apnar halka blue & purple er mix pochondo hoy, tahole uporer ta kete nicher line ta use korte paren */
+    /* background: linear-gradient(135deg, #edf2f8 0%, #dce3f1 50%, #e2dcf1 100%); */
+
+    color: #334155; 
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* --- THE MOVING BACKGROUND CONTAINER --- */
+#particles-js {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -1; /* Puts the network safely behind everything else */
+}
+
+/* --- OWNER TEXT --- */
+#owner {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    padding: 10px;
+    color: #2c3e50; /* Dark grey for visibility on white */
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    z-index: 10;
+}
+
+/* --- HEADER STYLING --- */
+#header {
+    color: #1a2a3a;
+    margin-top: 10%;
+    margin-left: 28%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    border-radius: 8px; /* Smoothed all corners for this layout */
+    background: rgba(255, 255, 255, 0.7); /* Frosted glass effect */
+    backdrop-filter: blur(5px);
+    box-shadow: 2px 2px 15px rgba(58, 123, 213, 0.2); 
+    z-index: 10;
+}
+
+#header h1 {
+    font-size: 1.8rem;
+}
+
+/* --- PLATFORM LOGOS LAYOUT --- */
+#platform {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 100vh;
+    width: 100%;
+    padding: 0 5vw; 
+}
+
+/* Updated backgrounds for the links/images */
+#codeforces a, 
+#beecrowed a,
+#codechef a {
+    display: block; /* Ensures the anchor tag wraps the image properly */
+}
+
+#codeforces img, 
+#beecrowed img {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(34, 56, 89, 0.15); 
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    object-fit: contain;
+}
+
+#codechef img {
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.2));
+    transition: transform 0.3s ease;
+}
+
+/* Hover effects */
+#codeforces img:hover, 
+#beecrowed img:hover, 
+#codechef img:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 15px 35px rgba(34, 56, 89, 0.25);
+}
